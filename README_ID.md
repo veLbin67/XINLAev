@@ -1,4 +1,4 @@
-🌐 **Language:** [🇬🇧 English](README.md) • [🇮🇩 Bahasa Indonesia](README_ID.md)
+🌐 **Language:** [🇬🇧 English](README.md) • [🇮🇩 Bahasa Indonesia](README_ID.md) • 📥 **[Download Releases](https://github.com/veLbin67/XINLAev/releases)**
 
 # XINLAev — All-in-One Android Performance & Input Engine Module
 
