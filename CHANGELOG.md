@@ -1,6 +1,6 @@
 # XINLAev Changelog
 
-## v2.0 (Testing / Upcoming)
+## v2.0
 - Perombakan WebUI 2.5 — Kini Jauh Lebih Ringan, Enteng & Clean!
   - Tersedia 2 Style Home: Tengah, Ringkas (Card), & tombol `? Panduan` cepat
   - Telemetry Bar 4-kolom (`CPU | GPU Adreno/Mali | RAM | TEMP`) & sekat 5-Engine
