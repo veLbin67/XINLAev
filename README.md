@@ -1,3 +1,5 @@
+🌐 **Language:** [🇬🇧 English](README.md) • [🇮🇩 Bahasa Indonesia](README_ID.md)
+
 # XINLAev — All-in-One Android Performance & Input Engine Module
 
 ![Latest Release](https://img.shields.io/github/v/release/veLbin67/XINLAev?label=Latest%20Release&style=flat-square)
