@@ -4,7 +4,8 @@
 
 ![Latest Release](https://img.shields.io/github/v/release/veLbin67/XINLAev?label=Latest%20Release&style=flat-square)
 ![Platform](https://img.shields.io/badge/Android-11--17%20(arm64--v8a)-3DDC84?style=flat-square)
-![Root](https://img.shields.io/badge/Root-KernelSU%20%7C%20Magisk%20%7C%20APatch-blue?style=flat-square)
+![Root](https://img.shields.io/badge/Root-KernelSU%20%7C%20Magisk%20%7C%20APatch-blue?style=flat-square)[![Donate](https://img.shields.io/badge/Donate-Tako.id-ff5e5b?style=flat-square&logo=ko-fi&logoColor=white)](https://tako.id/Aivel/gift)
+
 
 **Runtime-Only Per-App Tuning • Zero-Placebo Hardware Lock • Full Auto-Restore**  
 Developed by **veL** ([Telegram](https://t.me/vlbin67) • [Discussion Group](https://t.me/vlbinchat67))
