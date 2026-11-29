@@ -1,5 +1,38 @@
 # Changelog
 
+## [v2.0] — 2026-11-30
+> Major release introducing **Engine 05 (XinTreme)**, **WebUI Cockpit v2.5**, per-module operation modes, and full C-binary upgrades.
+
+### WebUI 2.5 Overhaul — Lighter, Faster & Cleaner
+* **2 Home Styles:** Choose between **Center** or **Compact (Card)** layout, complete with a quick `?` guide button.
+* **4-Column Telemetry Bar:** Live monitoring for `CPU | GPU Adreno/Mali | RAM | TEMP` alongside a segmented 5-Engine status bar.
+* **Cleaner Navigation & Descriptions:** Refined Modules, Profile, and System tabs with **Full / Compact** description toggles and selectable explanation styles (**Technical / Simple**).
+* **Smarter Profile Tab:** Built-in Game Scanner, Browser/Launcher support, active effect breakdown, and Custom Ping configuration.
+* **One-Tap Diagnostics:** Collect both logs in one click (**HW Probe + Log**) plus an **18-Gate Spec Sheet** (SoC, GPU, Root/ROM, Governor, Devfreq/Bus, Touch & TCP details).
+* **Snappier UI Response:** Lag-free interaction, double-tap prevention, and smooth app list scrolling.
+
+### New Operation Modes, Detection & Protections
+* **Per-Module Operation Mode:** Configure `Auto` or `Always On` mode independently for each engine.
+* **Always-On Safety Guard:** Automatic thermal throttling at `45°C` plus **Charging Eco** mode while plugged in.
+* **Instant Floating / PiP Detection:** Wakes immediately from standby with zero delay when opening floating windows or PiP.
+
+### 05 / XinTreme Engine *(Hazard Gate, Default OFF)*
+* **Full Hardware Overdrive:** Focused on CPU & GPU Clock Lock, KGSL anti-sleep, AdrenoBoost, Bus/DDR/L3 scaling, WALT/Schedutil Overdrive, VM Low-Latency, and CPU DMA `0µs`.
+* **Triple Built-In Protection:** Thermal Cutoff (`45°C` / `43°C`), Charging Guard, and Safety Timer.
+
+### 4 C-Binary Engines Audit & Upgrade
+* **TSAB v2.1:** Added MTK/Exynos driver support, UClamp `KEEP_ALL 0x18`, and LIFO state restore.
+* **GSAB v4.1:** Kernel 4.9 `cpuinfo_max_freq` fallback, Sensor Priority Boost, and UClamp restore.
+* **NSAB v1.1:** `IFF_UP`, `464XLAT`, auto BBR v1–v3, IPv4+IPv6 DSCP 46, RPS/IRQ, and `qdisc` optimization.
+* **FSAB v2.2+:** Frame Lab fixes, `KEEP_ALL 0x18`, SchedTune 4.9, SchedLib, AdrenoBoost, and thread repinning.
+
+### Stability & Compatibility
+* **Unified Thermal Guard (`45°C` / `43°C`):** Includes status notifications when triggered and when temperatures recover.
+* **System Safeguards:** `xin_restore` wakelock on screen-off and **Boot Crash Guard** for automatic post-crash recovery.
+* **Safe Installation:** 100% runtime-only (`0%` `/system` modifications), auto-ignore Hybrid Mount during flash, and full Manager auto-update support (`Android 11–17`, `Kernel 6.6 EEVDF`).
+
+---
+
 ## [v1.0.2] — 2026-11-25
 > Initial public All-in-One release (including minor bug hotfixes).
 
