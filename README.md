@@ -1,4 +1,4 @@
-# XINLAev — All-in-One Android Performance & Input Engine
+# XINLAev — All-in-One Android Performance & Input Engine Module
 
 ![Latest Release](https://img.shields.io/github/v/release/veLbin67/XINLAev?label=Latest%20Release&style=flat-square)
 ![Platform](https://img.shields.io/badge/Android-11--17%20(arm64--v8a)-3DDC84?style=flat-square)
