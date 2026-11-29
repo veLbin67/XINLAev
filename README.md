@@ -1,4 +1,5 @@
-🌐 **Language:** [🇬🇧 English](README.md) • [🇮🇩 Bahasa Indonesia](README_ID.md) • 📥 **[Download Releases](https://github.com/veLbin67/XINLAev/releases)**
+🌐 **Language:** [🇬🇧 English](README.md) • [🇮🇩 Bahasa Indonesia](README_ID.md) • 📥 **[Download Releases](https://github.com/veLbin67/XINLAev/releases)** [![Donate](https://img.shields.io/badge/Donate-Tako.id-ff5e5b?style=flat-square&logo=ko-fi&logoColor=white)](https://tako.id/Aivel/gift)
+
 
 # XINLAev — All-in-One Android Performance & Input Engine Module
 
