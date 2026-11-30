@@ -1,3 +1,6 @@
+<img width="2560" height="1428" alt="18668" src="https://github.com/user-attachments/assets/36f03c07-657c-4d13-8f23-06eecfcda665" />
+
+
 🌐 **Language:** [🇬🇧 English](README.md) • [🇮🇩 Bahasa Indonesia](README_ID.md) • 📥 **[Download Releases](https://github.com/veLbin67/XINLAev/releases)**
 
 # XINLAev — All-in-One Android Performance & Input Engine Module
