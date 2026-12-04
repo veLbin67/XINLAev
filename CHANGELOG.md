@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2.0.1] - 04-12-2026
+update-binary standar Magisk + Action button auto-open WebUI.
+
+
 ## [v2.0] — 2026-11-30
 > Major release introducing **Engine 05 (XinTreme)**, **WebUI Cockpit v2.5**, per-module operation modes, and full C-binary upgrades.
 
