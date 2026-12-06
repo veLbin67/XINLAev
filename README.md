@@ -40,3 +40,5 @@ Developed by **veL** ([Telegram](https://t.me/vlbin67) • [Discussion Group](ht
 
 ### 4. Locked Features or Found a Bug?
 Tap **Collect 2 Logs** on the Home tab (or go to **System → Hardware → Export Log**) — 100% read-only & safe — then share both saved files from `Download/` to the [Discussion Group](https://t.me/vlbinchat67).
+
+All MRVL projects here are built as personal hobby projects. If you find them useful, feel free to support via donations or help improve stability by sending logs and bug reports. Strictly no copying, cloning, or mirroring/redistributing without linking the original release source.
