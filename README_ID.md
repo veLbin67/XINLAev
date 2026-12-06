@@ -42,3 +42,5 @@ Developed by **veL** ([Telegram](https://t.me/vlbin67) • [Discussion Group](ht
 
 ### 4. Ada Fitur Terkunci atau Menemukan Bug?
 Tekan **Kumpulkan 2 Log** di tab Home (atau buka **Sistem → Hardware → Ekspor Log**) — 100% read-only & aman — lalu kirim kedua file di folder `Download/` ke [Grup Diskusi](https://t.me/vlbinchat67).
+
+Semua project MRVL di sini dibuat sebagai proyek hobi pribadi. Jika terasa bermanfaat, silakan dukung lewat donasi atau bantu tingkatkan stabilitas dengan mengirim log dan laporan bug. Dilarang keras menyalin mentah, menjiplak, atau mirror/re-upload tanpa mencantumkan sumber rilis asli.
