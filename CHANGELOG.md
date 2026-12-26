@@ -2,8 +2,6 @@
 
 ## [3.0.0]
 
-### Added
-
 #### Core & Presets
 - Major XINLAev 3.0 upgrade (5 Engines + XinTreme + MSAB), Non-Zygisk Android 11–17 ARM64.
 - Ready out of the box: EN default & Auto Mode (0 apps = zero load at start).
