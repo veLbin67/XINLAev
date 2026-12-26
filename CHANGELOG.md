@@ -1,5 +1,147 @@
 # Changelog
 
+## [3.0.0]
+
+### Added
+
+#### Core & Presets
+- Major XINLAev 3.0 upgrade (5 Engines + XinTreme + MSAB), Non-Zygisk Android 11–17 ARM64.
+- Ready out of the box: EN default & Auto Mode (0 apps = zero load at start).
+- Default tuned setup: TSAB Dual+SatSet, GSAB Max, NSAB Esports, FSAB Med+BG Iso+Pin, MSAB Balanced, XT locked OFF.
+- Thermal Guard enabled automatically in the 40-48°C range.
+- Smooth 2-stage thermal ramp (42°C -> 45°C) to prevent sudden drops.
+- 5 one-tap Module Presets on Home (Cool / Daily / Esports / Max / Rec) + Default.
+- 6 App Templates (FPS Cool / FPS Max / MOBA / Open World / Chill / Global).
+
+#### MSAB (Module 05 — Memory, LMKD Shield & Storage)
+- New MSAB engine supporting Magisk, KernelSU, and APatch.
+- 3 real presets (Light, Balanced, Max) ranging from multitasking to clean RAM.
+- LMKD Shield (-700) to keep Discord & Screen Recorder alive in-game.
+- Automatic shield restore when unchecked and whitelist skipping during Trim.
+- Smart RAM Trim that skips cleanup automatically when >4.5GB RAM is free.
+- VM Anti-Stutter & Storage I/O Boost.
+- Real-time MSAB mode syncing in the UI.
+
+#### NSAB (Network)
+- Transition-Only Net Guard (opt-in) blocking IPv4/IPv6 background traffic.
+- Multi-user DSCP 46, policy-route handover & 16KB-ready binaries.
+- DownloadManager pass-through while in-game.
+- Clear Net Guard status (STANDBY / BLOCKED 0 / count) + session TCP retrans log.
+- Flexible whitelist (Chrome, YT, YT Music, default launcher).
+
+#### TSAB ("SatSet" — Touch)
+- Disabled AOSP resampling (`ro.input.noresample=1`).
+- Xiaomi Tier 1 IOCTL (`/dev/xiaomi-touch`, max rate & bump node).
+- OPLUS/Realme Tier 1 (`oplus_tp_limit=0` & `direction=1`).
+- Expanded Tier 1 Vivo/iQOO touch support.
+- Samsung Tier 1 support (`set_game_mode` & `dead_zone`).
+- Auto-trace SPI/I2C touch bus chains to prevent sleep.
+- Touch IRQs moved to Big-Cores.
+- Boosted `input_boost_ms`, MTK `tchbst` & system touch settings.
+- Smart Tier 2 touch tuning.
+- Stock ROM touch settings preservation after exiting games.
+
+#### FSAB (Frame & Recording)
+- Modern frame-pacing thread detection (Vulkan / Swappy / Adreno).
+- Automatic BG Isolation lock on homogeneous CPUs.
+- Real BG Keep-Alive audio & accurate screen-off detection.
+- Screen-Record Boost add-on with C2 encoder & EvRec support.
+- Auto-detection of screen recording boost (EvRec or system).
+- Selective encoder/composer boost & lower thermal load when recording.
+
+#### Engine, XinTreme & Kernel 6.6
+- WALT group migrate & daemon LMKD anti-kill.
+- XT: Hold System Thermal Throttle (ADPF / sconfig / KGSL).
+- Per-app Target FPS/Hz with automatic restore.
+- Kernel 6.6: Even WALT `input_boost` across all cores for GSAB/TSAB.
+- Kernel 6.6: Optimized SPI bus chain & anti-duplicate power control.
+- Kernel 6.6: Added `walt sched_lib_name`, `glink_slpi` & sensor IRQs.
+- Kernel 6.6: Safe auto-probe for kernels <5.10 & low-end devices.
+- Magisk: Full ZIP installer + strict ARM64 & Android 11+ checks.
+
+#### Backup, Restore, Reset & QoL
+- Full Backup/Restore for engines, profiles, 5 presets, Audio, WL & Shield.
+- UI Backup/Restore (theme, palette, texture, nav, corners).
+- Factory Reset restoring the module & entire UI to fresh-flash state.
+- Clean restoration of all QoL settings upon uninstall.
+- Auto-DND, Rotation Lock & Auto-Brightness Lock.
+
+#### WebUI (Doff Space UI)
+- Full Doff Space UI redesign with borderless Soft-Doff cards.
+- Segmented borderless cards & compact engine chips.
+- 9 palettes (Horizon, Nebula, Pulsar, Corona, Aurora, Red Giant, Classic, Quasar, Eclipse).
+- 4 textures (Starfield, Nebula, Void, Black Hole OLED).
+- Solid-core planet dial with rotating rings & comet.
+- Smooth twinkling stars + constellation accent on planet dial.
+- 6-arc engine radar & cosmic touch ripples on planet dial.
+- Dynamic thermal glow on Home planet & red XT indicator.
+- Minimal borderless Classic XINLAev UI option (Astro default).
+- Complete Settings Hub with sub-pages & System Hub search.
+- Isolated Danger Zone to prevent accidental taps.
+- `[OFF|ON]` pill toggles & spring sliding switches.
+- Sliding tab bar & instant profile filter pill animation.
+- 120Hz anim toggle, Info/Description buttons & About page.
+- Mini phone Live Sandbox inside appearance settings.
+- Card corners (Sharp / Studio / Plush) & cosmic wavy slider.
+- Symmetrical bottom nav bar (Capsule / Full styles).
+- Light frosted glass blur (sheets/dialogs) & adaptive dock.
+- Velocity-tracked swipe-down to close sheets.
+- Sticky status pill on scroll & full Back stack (incl. chips).
+- Snappier UI response & auto-sync when refocusing.
+- Instant launch, app list & tab switch via pure C (60/90Hz ok).
+
+#### Telemetry & Home
+- 2x2 Bento cards (+ battery %) & Bento matrix gauges.
+- 10-LED CPU/GPU/RAM/Temp gauges & rolling numbers.
+- Live battery Wattage on Home & session Watt/NG stats.
+- 14-session thermal heatmap + Manual & +CHG labels.
+- Show/hide toggles for Home cards.
+- Always On / Manual toggle & per-module mode status.
+- Stuck daemon CPU warning banner directly on Home.
+
+#### Profiles, Presets & Lab
+- Full Auto-Scan Games (Android category + engine libs).
+- Direct Launch button & safe cleanup of removed targets.
+- Long-press Quick Peek on app list & quick -/+ steppers.
+- Up to 5 user-saved Custom Presets per app profile.
+- Share/Import preset codes (`XIN1`).
+- Undo button when deleting presets or switching templates.
+- Lab: Quick Switch & manual lock sync when returning to Auto.
+- Lab: FPS percentile chart & interactive ping chart scrubbing.
+- Lab: Interactive Touch Lab delay chart & live Hz Gyro scope.
+- Lab: Simple Sheet sliding ruler.
+- Lab: Export themed PNG cards (+ % gain & comparison bars).
+
+#### Diagnostics, Language & Support
+- 4-filter Log viewer + search + 1-tap Live Snapshot.
+- 4-server DNS Test & engine health Self-Check.
+- Conflict, GameSpace clash & stuck daemon CPU checks.
+- Conflict Check: Scans module names & IDs (case-insensitive), legacy modules, root tuners & Battery Saver.
+- Network Info: Shows active VPN tunnel & OEM game daemon status in Probe & Net Lab.
+- Vivo/MTK probe info & log-sending helper popup.
+- Lightweight 5-lang support (EN / ID / RU / ZH / KO) + Telegram fix info.
+- Offline QRIS donation (+ Save to Gallery) & Tako support.
+
+### Changed
+
+- Tuned GSAB/TSAB sensor & touch priority floors for cooler 400Hz gameplay.
+- Improved GSAB sensor queue efficiency within factory Hz limits.
+- Consistent engine chip capitalization, gyro-less display & clean Data Saver restore.
+- Upgraded Lab PNG export resolution to sharp 2x HD (1440x1880) with neutral 0% badge.
+- Switched Lab Touch tail-latency metric to P95 cut & updated About DS 7.0 label.
+
+### Fixed
+
+- FSAB auto-refloor (3x retry cap) & cleaner WALT game-lib matching.
+- Mali / Exynos / Xclipse devfreq GPU floor & Exynos 80% lock.
+- DNS Test, Touch Lab saving & first-run Lab test stability.
+- Touch Lab charts, Quick Peek, telemetry bars & presets.
+- Refresh interval & accent glow sync after reset/restore.
+- Prevented Touch Extreme restarts on devices without DMA latency node.
+- Narrowed Qualcomm SLPI sensor IRQ pinning to avoid modem/audio/DSP IRQs.
+- Enabled clickable Toast Undo, proper Touch Lab status label & faster DNS compare.
+- Stricter Xiaomi report-rate check, exact BBR token match & homogeneous CPU BG lock.
+
 ## [v2.0.1] - 04-12-2026
 update-binary standar Magisk + Action button auto-open WebUI.
 
